@@ -1,0 +1,3 @@
+# containerlab がデプロイ時に生成するディレクトリ
+clab-*/
+*.bak
